@@ -4,4 +4,4 @@
     br = branch
     cm = commit
     lg = log --oneline --graph --decorate --all
-    last = log -1 head
+    last = log -1 HEAD
